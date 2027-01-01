@@ -1,0 +1,10 @@
+{
+  "description": "A digital school library platform where students find and reserve books, while librarians manage inventory, borrowing, returns, and reservations in one place.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
